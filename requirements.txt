@@ -1,0 +1,14 @@
+# Core
+streamlit>=1.50
+pandas>=2.2
+plotly>=5.24
+sqlglot>=26.0
+anthropic>=0.80
+python-dotenv>=1.0
+pydantic>=2.7
+
+# Testing
+pytest>=8.0
+
+# Optional: semantic schema retrieval (set USE_SEMANTIC_RETRIEVAL=true)
+# sentence-transformers>=3.0

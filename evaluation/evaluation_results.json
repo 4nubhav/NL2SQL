@@ -1,0 +1,5 @@
+{
+  "mode": "not_run",
+  "reason": "The full evaluation requires the real Olist database (data/database/olist.db) and an ANTHROPIC_API_KEY. Neither was available when this project was generated, so no accuracy numbers are reported here. Run: python scripts/evaluate_model.py",
+  "records": []
+}
